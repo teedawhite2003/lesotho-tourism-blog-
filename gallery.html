@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background:#111;
+            color:white;
+        }
+
+        header{
+            background:#000;
+            text-align:center;
+            padding:20px;
+        }
+
+        header h1{
+            margin-bottom:10px;
+            font-size:40px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        .content{
+            padding:40px;
+        }
+
+        /* GALLERY GRID */
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+            gap:20px;
+        }
+
+        .gallery img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+            border-radius:12px;
+            transition:0.5s;
+            box-shadow:0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .gallery img:hover{
+            transform:scale(1.05);
+        }
+
+        /* VIDEO SECTION */
+
+        .video-section{
+            margin-top:60px;
+        }
+
+        .video-section h2{
+            text-align:center;
+            margin-bottom:30px;
+            font-size:35px;
+            color:gold;
+        }
+
+        .videos{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(350px, 1fr));
+            gap:25px;
+        }
+
+        .videos video{
+            width:100%;
+            border-radius:12px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* SOCIALS */
+
+        .socials{
+            text-align:center;
+            margin-top:50px;
+            font-size:18px;
+        }
+
+        .socials a{
+            color:gold;
+            text-decoration:none;
+            margin:0 10px;
+        }
+
+        footer{
+            background:#000;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+
+    <h1>Gallery</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Travel Stories</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+</header>
+
+<div class="content">
+
+    <!-- IMAGE GALLERY -->
+
+    <div class="gallery">
+
+        <img src="https://toptravel.co.za/wp-content/uploads/2024/04/LESOTHO-HOSTS-1024x573.jpg">
+
+        <img src="https://www.roxannereid.co.za/uploads/3/7/7/8/3778676/roxannereid-1l3a6509-20181121_orig.jpg">
+
+        <img src="https://images.squarespace-cdn.com/content/v1/5984394de6f2e181003b0dab/6c19a845-38f9-48a1-8324-c0742834bf84/Maliba+Lodge+in+Tsehlanyane+National+Park+cred+John+Karwoski.jpg">
+
+        <img src="https://www.kanaga-at.com/wp-content/uploads/2021/07/lesotho_paesaggi_del_lesotho.jpg">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUlqzXeD__e1IRXI__VRH7mYFJntdD9pyDrQ&s">
+
+        <img src="https://www.dirtyboots.co.za/images/converted/Pony_Trekking_-_Semonkong_Lodge_-_Cropped__0043_EMG_6211_50_sharpen_scaled_750w_450h.webp">
+
+
+        <img src="https://www.lesothotourpackages.com/wp-content/uploads/2025/08/IMG-20250712-WA0085.jpg">
+
+        <img src="Kani.JPG.JPEG">
+
+         <img src="https://cdn.getyourguide.com/img/tour/61fa37b1de41eafe77ece0da648a903b12050ffc6cce7a5408df438841e89b37.jpg/68.jpg">
+
+        <img src="https://www.lesothotourpackages.com/wp-content/uploads/2025/07/1000549419.webp">
+
+        <img src="https://tourismguideafrica.com/wp-content/uploads/2019/08/Afriski--1024x767.jpg">
+
+        <img src="https://www.lesotho-info.co.za/info/articles/1199/images/top_pic.jpg">
+
+    </div>
+
+
+    <!-- SOCIALS -->
+
+    <div class="socials">
+
+        <p>Follow us:</p>
+
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a>
+
+        <p style="margin-top:15px;">
+            Contact: info@visitlesotho.com
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Visit Lesotho
+</footer>
+
+</body>
+</html>
